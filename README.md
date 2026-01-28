@@ -19,19 +19,37 @@ Este projeto foi construído com as seguintes ferramentas:
 🔹 GitHub Pages para hospedagem da versão final
 
 ## 📁 Estrutura do Projeto
+
 ```plaintext
-react-form/
-├── public/
-│   └── index.html
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── App.jsx
-│   └── main.jsx
-├── .gitignore
-├── package.json
-├── vite.config.js
-└── README.md
+REACT_FORM/
+└── vite-form/
+    ├── dist/
+    │   ├── assets/
+    │   │   ├── BG_Astronalta-DHYvdLQ.svg
+    │   │   ├── index-BF0lCHWV.js
+    │   │   └── index-DPWkpK13.css
+    │   ├── BG_Astronalta.svg
+    │   └── index.html
+    ├── node_modules/
+    ├── public/
+    │   └── BG_Astronalta.svg
+    ├── src/
+    │   ├── assets/
+    │   ├── components/
+    │   │   ├── MyForm.css
+    │   │   └── MyForm.jsx
+    │   ├── App.css
+    │   ├── App.jsx
+    │   ├── index.css
+    │   └── main.jsx
+    ├── .gitignore
+    ├── eslint.config.js
+    ├── index.html
+    ├── LICENSE
+    ├── package-lock.json
+    ├── package.json
+    ├── README.md
+    └── vite.config.js
 ```
 
 ## ⚙️ Como Usar (Instalação)
